@@ -1,11 +1,12 @@
       명령어            |   단축키    |  설명
 Go To                  | Ctrl + G   | 원하는 주소로 이동
-Execute untill cursor  |    F4      | 커서 위치까지 실행
+Execute untill cursor  |    F4      | 커서 위치까지 실행 (커서 위치에 있는 명령어는 실행X)
 Comment                |    ;       | 주석
 User-defined comment   |            | 마우스 우클릭 메뉴 "Search for User-defined comment
 Label                  |    :       | Label 추가
 User-defined label     |            | 마우스 우클릭 메뉴 "Search for User-defined label
 Set/Reset BreakPoint   |    F2      | BP 설정/해제
+BP List 보기            | Alt + B    | BP 리스트 보기
 Run                    |    F9      | 실행(BP가 걸려있는 곳에 정지)
 Shoe the current EIP   |    *       | 현재 EIP 위치를 보여준다.
 Show the previous Cursor |  -       | 직전 커서 위치를 다시 보여준다.
