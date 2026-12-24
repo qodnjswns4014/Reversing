@@ -1,6 +1,7 @@
       명령어            |   단축키    |  설명
 Go To                  | Ctrl + G   | 원하는 주소로 이동
 Execute untill cursor  |    F4      | 커서 위치까지 실행 (커서 위치에 있는 명령어는 실행X)
+Execute untill return  | Ctrl + F9  | 함수의 Ret까지 실행 (DLL의 함수 구현 코드에서 실행했는데 안 된 때가 있었는데 왜지?)
 Comment                |    ;       | 주석
 User-defined comment   |            | 마우스 우클릭 메뉴 "Search for User-defined comment
 Label                  |    :       | Label 추가
