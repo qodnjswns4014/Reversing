@@ -7,6 +7,7 @@ Label                  |    :       | Label 추가
 User-defined label     |            | 마우스 우클릭 메뉴 "Search for User-defined label
 Set/Reset BreakPoint   |    F2      | BP 설정/해제
 BP List 보기            | Alt + B    | BP 리스트 보기
+view - Memory 보기      | Alt + M    |
 Run                    |    F9      | 실행(BP가 걸려있는 곳에 정지)
 Shoe the current EIP   |    *       | 현재 EIP 위치를 보여준다.
 Show the previous Cursor |  -       | 직전 커서 위치를 다시 보여준다.
